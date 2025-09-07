@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participe - Guardiões da Amazônia</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Foto_logo_aplicativo_GD_da_amaz%C3%B4nia.png" alt="Logo Guardiões da Amazônia" class="logo">
+            <h1>Guardiões da Amazônia</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biodiversidade.html">Biodiversidade</a></li>
+                    <li><a href="mapa.html">Mapa</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="participe.html">Participe</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Faça Parte do Movimento</h2>
+        <p>Sua opinião é muito importante para nós. Envie suas dúvidas, sugestões ou participe do nosso projeto preenchendo o formulário abaixo.</p>
+
+        <form class="contact-form">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensagem:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit" onclick="alert('Obrigado pelo seu contato!'); return false;">Enviar Mensagem</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guardiões da Amazônia - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

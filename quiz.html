@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Guardiões da Amazônia</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Foto_logo_aplicativo_GD_da_amaz%C3%B4nia.png" alt="Logo Guardiões da Amazônia" class="logo">
+            <h1>Guardiões da Amazônia</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biodiversidade.html">Biodiversidade</a></li>
+                    <li><a href="mapa.html">Mapa</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="participe.html">Participe</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Quiz da Biodiversidade</h2>
+        <p>Teste seus conhecimentos sobre a fauna e flora da Amazônia!</p>
+
+        <form id="quiz-form">
+            <div class="question">
+                <p>1. Qual é o maior felino das Américas, encontrado na Amazônia?</p>
+                <label><input type="radio" name="q1" value="a"> Leão</label>
+                <label><input type="radio" name="q1" value="b"> Onça-Pintada</label>
+                <label><input type="radio" name="q1" value="c"> Tigre</label>
+            </div>
+
+            <div class="question">
+                <p>2. Qual o nome da famosa planta aquática com folhas gigantes?</p>
+                <label><input type="radio" name="q2" value="a"> Vitória-Régia</label>
+                <label><input type="radio" name="q2" value="b"> Orquídea</label>
+                <label><input type="radio" name="q2" value="c"> Samambaia</label>
+            </div>
+
+            <div class="question">
+                <p>3. O boto-cor-de-rosa é um tipo de:</p>
+                <label><input type="radio" name="q3" value="a"> Peixe</label>
+                <label><input type="radio" name="q3" value="b"> Anfíbio</label>
+                <label><input type="radio" name="q3" value="c"> Golfinho de água doce</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Ver Resultado</button>
+        </form>
+
+        <div id="quiz-result"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guardiões da Amazônia - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/quiz.js"></script>
+</body>
+</html>
